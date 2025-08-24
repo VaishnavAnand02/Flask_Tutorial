@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome, {{ name }}!</h1>
+        <p>You're learning Flask. 🎉</p>
+        <a href="{{ url_for('about') }}">About</a>
+    </div>
+</body>
+</html>
